@@ -41,7 +41,7 @@ class print_xml :
         self.json_path = ""
         self.section_num = 0
         
-    def hwpx_paser(self):
+    def hwpx_parser(self):
         # 명령행 인자가 올바르게 전달되었는지 확인
         if len(sys.argv) == 1:
             sys.exit(1)
@@ -545,7 +545,7 @@ class print_xml :
 if __name__ == "__main__" :
     
     px = print_xml() 
-    argv = px.hwpx_paser()
+    argv = px.hwpx_parser()
     i = False 
     # 성공적으로 파일을 읽어왔다면 i가 True가 됨
     

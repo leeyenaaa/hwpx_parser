@@ -11,7 +11,7 @@ hwpx 파일을 파싱해서 JSON으로 변환하는 도구입니다.
 ## 설치
 
 ```bash
-pip install -r 2024_hwpx_paser/requirement.txt
+pip install -r 2024_hwpx_parser/requirement.txt
 ```
 
 ## 사용방법
@@ -19,7 +19,7 @@ pip install -r 2024_hwpx_paser/requirement.txt
 ### CLI로 실행
 
 ```bash
-python 2024_hwpx_paser/hwpx_parser/hwpx_to_json.py 문서파일.hwpx
+python 2024_hwpx_parser/hwpx_parser/hwpx_to_json.py 문서파일.hwpx
 ```
 
 ### 코드에서 사용
@@ -56,7 +56,7 @@ px.parser("입력파일.hwpx", "결과저장경로/")
 ## 프로젝트 구조
 
 ```
-├── 2024_hwpx_paser/          # 메인 파서 패키지
+├── 2024_hwpx_parser/          # 메인 파서 패키지
 │   ├── hwpx_parser/
 │   │   ├── parser.py          # 핵심 파싱 로직
 │   │   ├── hwpx_to_json.py    # CLI 진입점

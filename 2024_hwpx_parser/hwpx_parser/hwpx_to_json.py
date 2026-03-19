@@ -40,7 +40,7 @@ class Parsing :
         
         
         
-    def hwpx_paser(self):
+    def hwpx_parser(self):
         # 명령행 인자가 올바르게 전달되었는지 확인
         if len(sys.argv) != 2:
             sys.exit(1)
@@ -308,7 +308,7 @@ class Parsing :
 if __name__ == "__main__" :
     
     px = Parsing() 
-    hwpx_file,file_name = px.hwpx_paser()
+    hwpx_file,file_name = px.hwpx_parser()
     i = False 
     i = px.get_xml(hwpx_file)
     # 성공적으로 파일을 읽어왔다면 i가 True가 됨

@@ -86,4 +86,4 @@ beautifulsoup4 4.12.3
 ## 5. 라이브러리 설치
 해당 라이브러리를 설치하기 위해서 아래와 동일하게 명령어 라인에서 입력하여 다운로드 받을 때, 사용자의 2가지 정보가 필요합니다. 'modi.changwon.ac.kr' 내 사용하는 사용자의 ID와 PW를 입력해주어야만 다운로드가 가능합니다.
 ```
-$ pip install git+https://modi.changwon.ac.kr/air_cwnu/2024_hwpx_paser
+$ pip install git+https://modi.changwon.ac.kr/air_cwnu/2024_hwpx_parser

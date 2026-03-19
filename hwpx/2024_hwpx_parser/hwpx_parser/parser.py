@@ -275,7 +275,7 @@ class print_xml:
 
 
 
-    def paser(self,file_path):
+    def parser(self,file_path):
         input_file_path = os.path.abspath(file_path)
 
     # 입력 파일이 존재하는지 확인
