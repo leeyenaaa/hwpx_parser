@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 문서 파일 (민감 문서 업로드 방지)
+*.hwp
+*.hwpx
+*.zip
+
+# 압축 해제 폴더
+zip_file/
